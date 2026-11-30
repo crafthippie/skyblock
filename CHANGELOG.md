@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.5.1](https://github.com/crafthippie/skyblock/compare/v2.5.0...v2.5.1) (2026-11-30)
+
+### Dependencies
+
+* **mise:** update dependency prek to v0.5.12 ([#187](https://github.com/crafthippie/skyblock/issues/187)) ([80fdd3c](https://github.com/crafthippie/skyblock/commit/80fdd3cc08bae9df8745120bae559193372459b0))
+* **patch:** pin quay.io/crafthippie/skyblock docker tag to 950b734 ([#185](https://github.com/crafthippie/skyblock/issues/185)) ([e79aed3](https://github.com/crafthippie/skyblock/commit/e79aed33c89995740239ed33a5f11ac895868577))
+* **patch:** update ghcr.io/dockhippie/minecraft-vanilla:1.20.1 docker digest to 097b301 ([#186](https://github.com/crafthippie/skyblock/issues/186)) ([fe556f3](https://github.com/crafthippie/skyblock/commit/fe556f31db5480b2cd4999262c06a0426bdaa7ad))
+
 ## [2.5.0](https://github.com/crafthippie/skyblock/compare/v2.4.9...v2.5.0) (2026-11-23)
 
 ### Features
