@@ -26,6 +26,6 @@ secretGenerator:
 images:
   - name: minecraft-server
     newName: quay.io/crafthippie/skyblock
-    newTag: 2.5.2
+    newTag: 2.5.2@sha256:e354db00b73c5c53b07fcfac21565a7f62d2ef56f9239c537f800e33d115f623
 
 ...
