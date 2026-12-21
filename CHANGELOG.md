@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.5.4](https://github.com/crafthippie/skyblock/compare/v2.5.3...v2.5.4) (2026-12-21)
+
+### Dependencies
+
+* **mise:** update dependency hugo to v0.172.4 ([#201](https://github.com/crafthippie/skyblock/issues/201)) ([03c0b45](https://github.com/crafthippie/skyblock/commit/03c0b4520bb14747202da84fb9d95d1fecf84496))
+* **mise:** update dependency prek to v0.6.2 ([#202](https://github.com/crafthippie/skyblock/issues/202)) ([25edf3c](https://github.com/crafthippie/skyblock/commit/25edf3c0c5dc8ef74380a9e8d63452bcc991f1a9))
+* **patch:** pin quay.io/crafthippie/skyblock docker tag to b97a85d ([#200](https://github.com/crafthippie/skyblock/issues/200)) ([6d02a0b](https://github.com/crafthippie/skyblock/commit/6d02a0b3ad6f892ffd9de098dc49a50b3e944b2d))
+
 ## [2.5.3](https://github.com/crafthippie/skyblock/compare/v2.5.2...v2.5.3) (2026-12-15)
 
 ### Dependencies
